@@ -7,6 +7,11 @@ no framework, no trackers, no analytics, no cookies.
 Hosting target: **Cloudflare Pages** for the site + **Cloudflare R2** for the APK, both on
 the free tier.
 
+> **Repo status:** GitHub repository `Gopal00NIraula/EchoCrowd` currently contains **only
+> this website** (`website/` + the root `.gitignore`). The Flutter app is not published to
+> GitHub yet, so paths mentioned below like `../PRIVACY-POLICY.md`, `../pubspec.yaml` and
+> `build/app/outputs/...` refer to the local project until the app code is added.
+
 ## Files
 
 | Path | Served at | Purpose |
@@ -73,7 +78,8 @@ You need a free Cloudflare account with `echocrowd.app` added as a zone (see ste
 
 ### Option B — Git integration (auto-deploy on push)
 
-1. Push this repository to GitHub (or GitLab / Bitbucket).
+1. The repository is already on GitHub at `Gopal00NIraula/EchoCrowd` (add or push
+   updates with `git push` from the local project folder).
 2. Cloudflare dashboard → **Workers & Pages** → **Create** → **Pages** → **Connect to Git**.
 3. Pick the repository and set:
    - **Framework preset:** `None`
