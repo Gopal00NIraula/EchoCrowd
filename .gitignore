@@ -1,0 +1,125 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Release signing material (never commit the keystore or its passwords)
+/android/key.properties
+/android/keystore/
+# Optional build-time YouTube Data API key (never commit)
+/android/youtube_api.key
+# Optional AdMob app ID + ad unit IDs (never commit real IDs)
+/android/admob.properties
+
+# Widget Preview related
+.widget_preview/
+
+# ---------------------------------------------------------------------------
+# Security: never commit signing material, keys, local config, env files,
+# APKs/AABs, build output or generated native files.
+# ---------------------------------------------------------------------------
+# Signing material, keys and certificates
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.p8
+*.pem
+*.key
+*.crt
+*.cer
+*.der
+*.mobileprovision
+*.provisionprofile
+key.properties
+admob.properties
+local.properties
+google-services.json
+GoogleService-Info.plist
+service-account*.json
+firebase-admin*.json
+
+# Environment files
+.env
+.env.*
+*.env
+
+# Local Android / iOS generated files
+/android/local.properties
+/android/.gradle/
+/android/.cxx/
+/android/.externalNativeBuild/
+/android/captures/
+/ios/Pods/
+/ios/Flutter/Generated.xcconfig
+/ios/Flutter/flutter_export_environment.sh
+/ios/Flutter/ephemeral/
+/ios/Flutter/App.framework
+/ios/Flutter/Flutter.framework
+/ios/Flutter/Flutter.podspec
+/ios/.symlinks/
+/ios/Runner/GeneratedPluginRegistrant.*
+
+# Build artifacts, packages and archives
+/dist/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.ipa
+*.idsig
+*.symbols
+*.dSYM/
+*.xcarchive/
+*.zip
+*.7z
+*.rar
+
+# Local tooling / IDE
+.gradle/
+.kotlin/
+.cxx/
+.opencode/
+.claude/
+*.log

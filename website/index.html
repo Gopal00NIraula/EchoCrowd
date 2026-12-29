@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EchoCrowd — Every phone is a mic. One speaker. One party.</title>
+  <meta name="description" content="Turn every phone in the room into a wireless karaoke mic. Guests join by QR or room code with no app or account; the host connects one Bluetooth speaker. Android APK out now.">
+  <meta name="theme-color" content="#0a0a0c">
+  <meta name="color-scheme" content="dark light">
+  <link rel="canonical" href="https://echocrowd.app/">
+
+  <!-- Icons & manifest -->
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="EchoCrowd">
+  <meta property="og:title" content="EchoCrowd — Every phone is a mic. One speaker. One party.">
+  <meta property="og:description" content="Guests join by QR or room code — no app, no account. The host connects one Bluetooth speaker. Karaoke, synced lyrics and up to 12 mics.">
+  <meta property="og:url" content="https://echocrowd.app/">
+  <meta property="og:image" content="https://echocrowd.app/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="EchoCrowd logo and tagline: Every phone is a mic. One speaker. One party.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="EchoCrowd — Every phone is a mic. One speaker. One party.">
+  <meta name="twitter:description" content="Turn every phone in the room into a wireless karaoke mic. Guests join by QR or room code — no app or account needed.">
+  <meta name="twitter:image" content="https://echocrowd.app/assets/img/og-image.png">
+
+  <!-- Fonts + styles -->
+  <link rel="preload" href="/assets/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/inter-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <script>document.documentElement.classList.add("js");</script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://echocrowd.app/#org",
+        "name": "EchoCrowd",
+        "url": "https://echocrowd.app/",
+        "logo": "https://echocrowd.app/assets/img/icon-512.png",
+        "email": "support@echocrowd.app",
+        "founder": { "@type": "Person", "name": "Gopal Niraula" }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://echocrowd.app/#website",
+        "url": "https://echocrowd.app/",
+        "name": "EchoCrowd",
+        "publisher": { "@id": "https://echocrowd.app/#org" }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "EchoCrowd",
+        "applicationCategory": "EntertainmentApplication",
+        "operatingSystem": "Android, iOS",
+        "description": "Turn phones into wireless microphones that all play through one Bluetooth speaker, with YouTube and local karaoke and synced lyrics.",
+        "downloadUrl": "https://download.echocrowd.app/latest.apk",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "publisher": { "@id": "https://echocrowd.app/#org" }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="EchoCrowd home">
+        <img class="brand__mark" src="/assets/img/brand-mark.png" width="46" height="26" alt="">
+        <span>EchoCrowd</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu" data-nav-toggle>
+        <span></span><span></span>
+      </button>
+      <nav class="nav" id="primary-nav" aria-label="Primary" data-nav>
+        <a href="#how-it-works">How it works</a>
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a class="btn btn--small btn--primary nav__cta" href="#download">Download APK</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============================== HERO ============================== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <p class="hero__brand">
+            <img src="/assets/img/brand-lockup.png" width="169" height="40" alt="EchoCrowd">
+          </p>
+          <h1 id="hero-title">
+            <span>Every phone</span>
+            <span>is a mic.</span>
+            <span class="soft">One speaker.</span>
+            <span class="soft">One party.</span>
+          </h1>
+          <p class="hero__sub">
+            Guests join by QR or room code — <strong>no app and no account needed</strong>. The host connects one Bluetooth speaker and everyone else just sings.
+          </p>
+          <div class="hero__actions">
+            <p class="soon-pill">
+              <span class="soon-pill__dot" aria-hidden="true"></span>
+              Coming soon to Google Play and the App Store
+            </p>
+            <a class="hero__link" href="#download">
+              Download the Android APK
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v13M6 12l6 6 6-6"/></svg>
+            </a>
+          </div>
+          <ul class="hero__facts" role="list">
+            <li>Up to 12 mics</li>
+            <li>No guest accounts</li>
+            <li>Voice stays on your Wi-Fi</li>
+          </ul>
+        </div>
+
+        <!-- CSS phone mockup (decorative; the copy beside it carries the same info) -->
+        <div class="hero__stage" aria-hidden="true">
+          <img class="stage-watermark" src="/assets/img/brand-mark.png" width="640" height="363" alt="">
+          <svg class="stage-echo" viewBox="0 0 600 600" fill="none">
+            <circle class="ring-static" cx="300" cy="300" r="288" stroke-width="1"/>
+            <circle class="ring-dash" cx="300" cy="300" r="228" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 16"/>
+            <circle class="ring-dash--rev" cx="300" cy="300" r="172" stroke-width="3" stroke-linecap="round" stroke-dasharray="120 960"/>
+            <circle class="ring-dot" cx="300" cy="12" r="3.5"/>
+          </svg>
+
+          <div class="guest-chip guest-chip--a">
+            <span class="guest-chip__dot"></span>
+            <span><strong>Asha</strong><small>mic on</small></span>
+          </div>
+          <div class="guest-chip guest-chip--b">
+            <span class="guest-chip__dot"></span>
+            <span><strong>Bikram</strong><small>singing</small></span>
+          </div>
+          <div class="guest-chip guest-chip--c">
+            <span class="guest-chip__dot"></span>
+            <span><strong>iPhone guest</strong><small>Safari · mic on</small></span>
+          </div>
+
+          <div class="phone">
+            <div class="phone__screen">
+              <span class="pm-island"></span>
+
+              <div class="pm-top">
+                <img src="/assets/img/brand-mark.png" width="34" height="19" alt="">
+                <span class="pm-top__bar"></span>
+                <span class="pm-top__title">Host Room</span>
+              </div>
+
+              <div class="pm-card pm-room">
+                <div class="pm-room__row">
+                  <span class="pm-label">ROOM CODE</span>
+                  <span class="pm-chip">● 4 mics</span>
+                </div>
+                <div class="pm-room__code">ABC 234</div>
+                <div class="pm-room__hint">Scan the QR or type the code to join</div>
+              </div>
+
+              <div class="pm-card pm-now">
+                <div class="pm-now__head">
+                  <span class="pm-label">NOW PLAYING</span>
+                  <span class="pm-chip pm-chip--white">
+                    <span class="pm-eq"><i></i><i></i><i></i></span>
+                    Synced
+                  </span>
+                </div>
+                <div class="pm-now__title">Practice Song — Karaoke</div>
+                <div class="pm-lyrics">
+                  <span>Second placeholder line</span>
+                  <span class="is-active">Third placeholder line</span>
+                  <span>Fourth placeholder line</span>
+                </div>
+                <div class="pm-progress"><span></span></div>
+              </div>
+
+              <div class="pm-mics">
+                <div class="pm-mic">
+                  <div class="pm-mic__top"><span class="pm-mic__dot"></span><strong>Asha</strong><span class="pm-mic__pct">85%</span></div>
+                  <div class="pm-mic__bar"><span style="--scale:.85;--delay:-.4s"></span></div>
+                </div>
+                <div class="pm-mic">
+                  <div class="pm-mic__top"><span class="pm-mic__dot"></span><strong>Bikram</strong><span class="pm-mic__pct">65%</span></div>
+                  <div class="pm-mic__bar"><span style="--scale:.65;--delay:-1.1s"></span></div>
+                </div>
+                <div class="pm-mic">
+                  <div class="pm-mic__top"><span class="pm-mic__dot"></span><strong>Sita</strong><span class="pm-mic__pct">50%</span></div>
+                  <div class="pm-mic__bar"><span style="--scale:.5;--delay:-1.9s"></span></div>
+                </div>
+                <div class="pm-mic">
+                  <div class="pm-mic__top"><span class="pm-mic__dot"></span><strong>Rohan</strong><span class="pm-mic__pct">75%</span></div>
+                  <div class="pm-mic__bar"><span style="--scale:.75;--delay:-2.4s"></span></div>
+                </div>
+              </div>
+
+              <div class="pm-nav">
+                <span class="is-active">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>
+                  Mics
+                </span>
+                <span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg>
+                  Play
+                </span>
+                <span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>
+                  Room
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ DOWNLOAD ============================ -->
+    <section class="section section--download sheet-start" id="download" aria-labelledby="download-title">
+      <div class="container">
+        <div class="download-card reveal">
+          <div class="download-card__main">
+            <p class="eyebrow">Android download</p>
+            <h2 id="download-title">Try EchoCrowd tonight, straight from your browser.</h2>
+            <p class="lede">Side-load the latest signed release on an Android phone. No Play Store account needed — just download, allow the install and start a room.</p>
+            <div class="download-actions">
+              <a class="btn btn--download" href="https://download.echocrowd.app/latest.apk" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 20h14"/></svg>
+                Download for Android (APK)
+              </a>
+              <p class="download-meta">
+                <span>v1.1.0 (build 2)</span>
+                <span>39.6 MB</span>
+                <span>29 Dec 2026</span>
+                <span>arm64</span>
+              </p>
+            </div>
+            <div class="checksum">
+              <div class="checksum__head">
+                <span>SHA-256 checksum</span>
+                <span class="checksum__tag">arm64</span>
+                <button class="copy-btn" type="button" data-copy="17c469cb3f43fa3fc93b02da059ddc87e87a60df6d40b5ff8fcd2fbd9b163a19" hidden>Copy</button>
+              </div>
+              <code>17c469cb3f43fa3fc93b02da059ddc87e87a60df6d40b5ff8fcd2fbd9b163a19</code>
+            </div>
+          </div>
+
+          <div class="download-card__side">
+            <div class="install-steps">
+              <p class="install-steps__title">How to install</p>
+              <ol>
+                <li>
+                  <strong>Download the APK</strong>
+                  <span>Tap the button above. If Chrome warns about this type of file, choose <em>Download anyway</em>.</span>
+                </li>
+                <li>
+                  <strong>Allow installs from your browser</strong>
+                  <span>Android will ask to allow “Install unknown apps” for your browser or file manager — switch it on, then go back.</span>
+                </li>
+                <li>
+                  <strong>Open the APK and install</strong>
+                  <span>Open the downloaded file, tap Install, then launch EchoCrowd, connect your speaker and start a room.</span>
+                </li>
+              </ol>
+            </div>
+            <p class="download-note">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="3"/><path d="M11 18.5h2"/></svg>
+              <span><strong>On iPhone?</strong> Guests don’t need the app at all — they scan the QR and join in Safari. The iOS app is coming soon to the App Store.</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================== HOW IT WORKS ========================== -->
+    <section class="section section--how" id="how-it-works" aria-labelledby="how-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">How it works</p>
+          <h2 id="how-title">Three small steps. One loud room.</h2>
+          <p class="lede">No cables, no mixer, no downloads for guests. Just the phones already in everyone’s pockets.</p>
+        </header>
+
+        <ol class="steps" role="list">
+          <li class="step reveal">
+            <div class="step__ring">
+              <svg viewBox="0 0 100 100" fill="none" aria-hidden="true">
+                <circle cx="50" cy="50" r="39" stroke="currentColor" stroke-width="13" stroke-dasharray="229.5 15.5" transform="rotate(11 50 50)"/>
+              </svg>
+              <span aria-hidden="true">1</span>
+            </div>
+            <p class="step__tag">Step 01</p>
+            <h3>Host starts a room</h3>
+            <p>Open EchoCrowd, connect your Bluetooth speaker and start a room. A QR code and a short room code appear on your phone.</p>
+          </li>
+          <li class="step reveal" style="--d:100ms">
+            <div class="step__ring">
+              <svg viewBox="0 0 100 100" fill="none" aria-hidden="true">
+                <circle cx="50" cy="50" r="39" stroke="currentColor" stroke-width="13" stroke-dasharray="229.5 15.5" transform="rotate(11 50 50)"/>
+              </svg>
+              <span aria-hidden="true">2</span>
+            </div>
+            <p class="step__tag">Step 02</p>
+            <h3>Guests scan the QR</h3>
+            <p>Everyone else joins by scanning the QR or typing the code — from the app or straight from their browser. No sign-up, no install.</p>
+          </li>
+          <li class="step reveal" style="--d:200ms">
+            <div class="step__ring">
+              <svg viewBox="0 0 100 100" fill="none" aria-hidden="true">
+                <circle cx="50" cy="50" r="39" stroke="currentColor" stroke-width="13" stroke-dasharray="229.5 15.5" transform="rotate(11 50 50)"/>
+              </svg>
+              <span aria-hidden="true">3</span>
+            </div>
+            <p class="step__tag">Step 03</p>
+            <h3>Sing together</h3>
+            <p>Every voice comes out of your one speaker. Search YouTube or play songs from your phone, with synced lyrics on the host and guest screens.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================= SCREENS ============================= -->
+    <section class="section" id="screens" aria-labelledby="screens-title">
+      <div class="container">
+        <header class="section-head section-head--center reveal">
+          <p class="eyebrow">Inside the app</p>
+          <h2 id="screens-title">A pocket mixer, jukebox and lyric sheet.</h2>
+          <p class="lede">Real screens from EchoCrowd — dark, quiet and out of the way so the party stays loud.</p>
+        </header>
+
+        <div class="screen-stage reveal" tabindex="0" role="region" aria-label="EchoCrowd app screenshots — scroll sideways on small screens">
+          <figure class="screen-card">
+            <div class="screen-phone">
+              <img src="/assets/img/screens/host_mics.webp" width="780" height="1688" loading="lazy" decoding="async" alt="EchoCrowd host screen showing four connected mics — Asha, Bikram, Sita and Rohan — with live level bars and volume sliders.">
+            </div>
+            <figcaption>
+              <strong>Mix every mic</strong>
+              <span>Level meters, volume and mute for up to 12 phones — all on the host screen.</span>
+            </figcaption>
+          </figure>
+          <figure class="screen-card">
+            <div class="screen-phone">
+              <img src="/assets/img/screens/play_hero.webp" width="780" height="1688" loading="lazy" decoding="async" alt="EchoCrowd Play screen with a search box, a now-playing card for a practice karaoke song, large synced lyrics and a big pause button.">
+            </div>
+            <figcaption>
+              <strong>Search, sing, repeat</strong>
+              <span>YouTube and local files in one place, with big synced lyrics and a queue when you want it.</span>
+            </figcaption>
+          </figure>
+          <figure class="screen-card">
+            <div class="screen-phone">
+              <img src="/assets/img/screens/browser_lyrics.webp" width="960" height="1920" loading="lazy" decoding="async" alt="EchoCrowd guest page in a phone browser showing large synced lyrics for the current song, a lyrics delay slider and the big live microphone button.">
+            </div>
+            <figcaption>
+              <strong>Lyrics on every phone</strong>
+              <span>Guests follow big synced lyrics in the app or in Safari, timed to the speaker with a tunable delay.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= FEATURES ============================ -->
+    <section class="section" id="features" aria-labelledby="features-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Features</p>
+          <h2 id="features-title">Everything the party needs. Nothing it doesn’t.</h2>
+          <p class="lede">A full wireless mic system and a karaoke machine, folded into one quiet app.</p>
+        </header>
+
+        <div class="feature-grid">
+          <article class="feature feature--wide reveal">
+            <div class="feature__copy">
+              <div class="feature__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M8.5 21h7"/></svg>
+              </div>
+              <h3>Up to 12 mics</h3>
+              <p>Every phone in the room becomes a wireless mic. Free hosts start with 4, rewarded ads add one at a time, and Party Pass or PRO unlocks all 12.</p>
+            </div>
+            <div class="mic-wall" aria-hidden="true">
+              <span><i style="--h:34%;--dl:-.2s"></i></span>
+              <span><i style="--h:58%;--dl:-.7s"></i></span>
+              <span><i style="--h:78%;--dl:-1.1s"></i></span>
+              <span><i style="--h:48%;--dl:-.4s"></i></span>
+              <span><i style="--h:88%;--dl:-1.5s"></i></span>
+              <span><i style="--h:64%;--dl:-.9s"></i></span>
+              <span><i style="--h:96%;--dl:-.1s"></i></span>
+              <span><i style="--h:72%;--dl:-1.3s"></i></span>
+              <span><i style="--h:52%;--dl:-.6s"></i></span>
+              <span><i style="--h:82%;--dl:-1.7s"></i></span>
+              <span><i style="--h:44%;--dl:-.3s"></i></span>
+              <span><i style="--h:68%;--dl:-1s"></i></span>
+            </div>
+          </article>
+
+          <article class="feature reveal" style="--d:80ms">
+            <div class="feature__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="4"/><path d="m10 9 5 3-5 3z"/></svg>
+            </div>
+            <h3>YouTube karaoke</h3>
+            <p>Search inside the app or paste a link, video ID or playlist. It plays in the official YouTube player — no downloads, no audio extraction.</p>
+          </article>
+
+          <article class="feature reveal" style="--d:120ms">
+            <div class="feature__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 11h12M4 16h14M4 21h9"/></svg>
+            </div>
+            <h3>Synced lyrics on every phone</h3>
+            <p>Lyrics are matched automatically from LRCLIB and stay in time — big on the host phone, and on guest phones and browsers with Party Pass or PRO.</p>
+          </article>
+
+          <article class="feature reveal" style="--d:180ms">
+            <div class="feature__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg>
+            </div>
+            <h3>Local songs</h3>
+            <p>Play MP3, M4A, WAV, OGG or FLAC straight from the host phone. Load an .lrc file or let EchoCrowd fetch lyrics for you.</p>
+          </article>
+
+          <article class="feature reveal" style="--d:80ms">
+            <div class="feature__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h11M4 12h7M4 18h5"/><path d="m15 10 5 3-5 3z"/></svg>
+            </div>
+            <h3>Queue mode</h3>
+            <p>Line songs up across YouTube and local files, and let guests send requests from their phone for you to approve, reorder or skip.</p>
+          </article>
+
+          <article class="feature reveal" style="--d:120ms">
+            <div class="feature__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 0 0-14.3-4.9L4 8"/><path d="M4 4v4h4"/><path d="M4 13a8 8 0 0 0 14.3 4.9L20 16"/><path d="M20 20v-4h-4"/></svg>
+            </div>
+            <h3>Autoplay similar</h3>
+            <p>When the queue runs dry, EchoCrowd picks a similar song and has it ready before the last note ends. Turn it off whenever you like.</p>
+          </article>
+
+          <article class="feature reveal" style="--d:180ms">
+            <div class="feature__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h9M17 8h3M4 16h3M11 16h9"/><circle cx="15" cy="8" r="2"/><circle cx="9" cy="16" r="2"/></svg>
+            </div>
+            <h3>Music-loudest mix</h3>
+            <p>Music starts at full volume with mics mixed on top. Separate Music and Microphones sliders, optional auto-duck and a feedback guard keep it balanced.</p>
+          </article>
+
+          <article class="feature reveal" style="--d:240ms">
+            <div class="feature__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
+            </div>
+            <h3>Browser guests for iPhone</h3>
+            <p>No app? No problem. iPhones and any other phone join from the browser over your local Wi-Fi — just scan the QR and allow the mic.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= PRICING ============================= -->
+    <section class="section" id="pricing" aria-labelledby="pricing-title">
+      <div class="container">
+        <header class="section-head section-head--center reveal">
+          <p class="eyebrow">Pricing</p>
+          <h2 id="pricing-title">Simple pricing. Guests never pay.</h2>
+          <p class="lede">Start free, unlock a night when the room fills up, or go PRO if you host often. Guests never need an account or a wallet.</p>
+        </header>
+
+        <div class="price-grid">
+          <article class="price reveal">
+            <h3 class="price__name">Free</h3>
+            <p class="price__desc">Everything you need for a small hangout.</p>
+            <p class="price__price"><span class="price__amount">$0</span><span class="price__per">forever</span></p>
+            <p class="price__alt">No account needed</p>
+            <ul class="price__list" role="list">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>Up to 4 guest mics</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>+1 mic per rewarded ad, up to 12 for the night</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>YouTube and local karaoke</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>Full synced lyrics on the host phone</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>Music and microphone mix sliders</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>Browser guests for iPhone</li>
+            </ul>
+            <p class="price__foot">Free forever</p>
+          </article>
+
+          <article class="price price--featured reveal" style="--d:100ms">
+            <p class="price__badge">Best for one night</p>
+            <h3 class="price__name">Party Pass</h3>
+            <p class="price__desc">Unlock the whole party for tonight — no subscription.</p>
+            <p class="price__price"><span class="price__amount">$1.99</span><span class="price__per">/ night</span></p>
+            <p class="price__alt">One night · up to 6 hours or until the room ends</p>
+            <ul class="price__list" role="list">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>All 12 mics</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>Queue Mode and guest song requests</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>Full synced lyrics on guest phones and browsers</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>Echo and reverb effects</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>No ads during the pass</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>Everything in Free</li>
+            </ul>
+            <p class="price__foot">Coming soon in the stores</p>
+          </article>
+
+          <article class="price reveal" style="--d:200ms">
+            <h3 class="price__name">PRO</h3>
+            <p class="price__desc">Everything unlocked, every room, with zero ads.</p>
+            <p class="price__price"><span class="price__amount">$4.99</span><span class="price__per">/ month</span></p>
+            <p class="price__alt">or $39.99 per year</p>
+            <ul class="price__list" role="list">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>Everything in Party Pass, always</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>12 mics in every room</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>Zero ads anywhere in the app</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>Sync PRO across phones with an account</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>Cancel anytime in Google Play or the App Store</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>Supports independent development</li>
+            </ul>
+            <p class="price__foot">Coming soon in the stores</p>
+          </article>
+        </div>
+
+        <div class="pricing__after reveal">
+          <p class="soon-pill soon-pill--dark">
+            <span class="soon-pill__dot" aria-hidden="true"></span>
+            Coming soon to Google Play and the App Store
+          </p>
+          <p class="pricing__note">Prices shown in USD; local prices and taxes are set by Google Play or the App Store. Guests always join free — no app, no account, no payment. Party Pass and PRO arrive with the store release.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================== FAQ =============================== -->
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="faq-grid">
+          <div class="faq-aside reveal">
+            <p class="eyebrow">FAQ</p>
+            <h2 id="faq-title">Good questions. Straight answers.</h2>
+            <p class="lede">Everything people ask before their first room. Anything missing? Send a note — a real person replies.</p>
+            <p class="contact-card">
+              <span class="contact-card__label">Ask us anything</span>
+              <a href="mailto:support@echocrowd.app">support@echocrowd.app</a>
+            </p>
+          </div>
+
+          <div class="faq-list reveal">
+            <details class="faq-item">
+              <summary>
+                How much latency should I expect?
+                <span class="faq-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-answer">
+                <p>The Bluetooth speaker is most of it. Standard Bluetooth (SBC or AAC) typically adds around 150–250 ms, while wired aux or USB is much faster (roughly 5–25 ms) and low-latency Bluetooth or LE Audio sits in between. <strong>Wired is the fastest option</strong>; EchoCrowd’s low-latency mode keeps the Wi-Fi hop small with 10 ms audio packets and a low-latency Wi-Fi lock.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                Do I need Wi-Fi or internet?
+                <span class="faq-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-answer">
+                <p>You need a local network: the host and guests on the same Wi-Fi, or guests connected to the host phone’s hotspot. Voice travels directly between the phones and never leaves your network, so no internet is needed to sing. YouTube and lyric lookups do need an internet connection; local files don’t.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                Can iPhone guests join without the app?
+                <span class="faq-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-answer">
+                <p>Yes. The host phone serves a small browser page over your local network. iPhone guests open the link or scan the QR in Safari, allow the microphone and start singing — no install, no account. Keep the page open and the screen on while singing, since iOS pauses the mic when Safari is in the background or the phone locks. The iPhone app is coming soon to the App Store.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                Is my voice recorded or sent to the cloud?
+                <span class="faq-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-answer">
+                <p>No. Voice is streamed in real time to the host phone over your local Wi-Fi and played through the speaker. It is not recorded or sent to EchoCrowd’s servers by default, and guests never need an account. If a recording feature is ever enabled by the host, the recording stays on the host’s device unless they share it. Read the full <a href="/privacy">Privacy Policy</a>.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                Do guests need the app or an account?
+                <span class="faq-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-answer">
+                <p>Never. Guests join by scanning the QR code or typing the room code — no install, no sign-up and no payment, on Android or iPhone. Only the host uses the EchoCrowd app, and a host account is optional (needed only to sync PRO across phones).</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                What can I sing?
+                <span class="faq-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-answer">
+                <p>YouTube karaoke and local audio files. Search inside EchoCrowd or paste a YouTube link, video ID or playlist — paste-a-link never uses search quota — or load MP3, M4A, WAV, OGG and FLAC files from the host phone. Synced lyrics are matched automatically from LRCLIB whenever they’re available.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                How do I get more than 4 mics?
+                <span class="faq-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-answer">
+                <p>Free rooms include 4 mics. When a fifth guest tries to join, the host can watch a short rewarded ad for one extra mic slot (up to 12 for the night), or unlock all 12 mics plus extras with <a href="#pricing">Party Pass for $1.99 or PRO</a>.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================== CTA + FOOTER ========================== -->
+  <div class="end-dark">
+    <section class="cta" aria-labelledby="cta-title">
+      <div class="container">
+        <img class="cta__mark" src="/assets/img/brand-mark.png" width="132" height="75" alt="" loading="lazy">
+        <h2 id="cta-title">Everyone’s already holding a mic.</h2>
+        <p class="cta__text">
+          Grab the Android APK for tonight, or say hello at <a href="mailto:support@echocrowd.app">support@echocrowd.app</a>. EchoCrowd is coming soon to Google Play and the App Store.
+        </p>
+        <p class="soon-pill">
+          <span class="soon-pill__dot" aria-hidden="true"></span>
+          Coming soon to Google Play and the App Store
+        </p>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="container">
+          <div class="footer-grid">
+            <div class="footer-brand-col">
+              <a class="footer-brand" href="/" aria-label="EchoCrowd home">
+                <img src="/assets/img/brand-mark.png" width="42" height="24" alt="">
+                <span>EchoCrowd</span>
+              </a>
+              <p class="footer-about">Every phone is a mic. One speaker. One party. Voice stays on your local network — made for living rooms, not servers.</p>
+            </div>
+            <div>
+              <p class="footer-title">Explore</p>
+              <ul class="footer-links" role="list">
+                <li><a href="#how-it-works">How it works</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#download">Android APK</a></li>
+              </ul>
+            </div>
+            <div>
+              <p class="footer-title">Legal</p>
+              <ul class="footer-links" role="list">
+                <li><a href="/privacy">Privacy</a></li>
+                <li><a href="/terms">Terms</a></li>
+                <li><a href="/delete-account">Delete account</a></li>
+                <li><a href="/app-ads.txt">app-ads.txt</a></li>
+              </ul>
+            </div>
+            <div>
+              <p class="footer-title">Contact</p>
+              <ul class="footer-links" role="list">
+                <li><a href="mailto:support@echocrowd.app">support@echocrowd.app</a></li>
+                <li><a href="#download">Download for Android</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="footer-bottom">
+            <p style="margin:0">© 2026 Gopal Niraula. EchoCrowd. All rights reserved.</p>
+            <p style="margin:0">No analytics. No cookies. No trackers.</p>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+  <script src="/assets/js/site.js" defer></script>
+</body>
+</html>
