@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>EchoCrowd — Every phone is a mic. One speaker. One party.</title>
-  <meta name="description" content="Turn every phone in the room into a wireless karaoke mic. Guests join by QR or room code with no app or account; the host connects one Bluetooth speaker. Android APK out now.">
+  <title>EchoCrowd - Every Phone Is a Karaoke Mic | Party Karaoke App</title>
+  <meta name="description" content="EchoCrowd turns every phone at the party into a karaoke mic through one Bluetooth speaker. Host plays YouTube karaoke, guests join by QR code. Free to try.">
   <meta name="theme-color" content="#0a0a0c">
   <meta name="color-scheme" content="dark light">
   <link rel="canonical" href="https://echocrowd.app/">
@@ -19,16 +19,16 @@
   <!-- Open Graph / Twitter -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="EchoCrowd">
-  <meta property="og:title" content="EchoCrowd — Every phone is a mic. One speaker. One party.">
-  <meta property="og:description" content="Guests join by QR or room code — no app, no account. The host connects one Bluetooth speaker. Karaoke, synced lyrics and up to 12 mics.">
+  <meta property="og:title" content="EchoCrowd - Every Phone Is a Karaoke Mic | Party Karaoke App">
+  <meta property="og:description" content="EchoCrowd turns every phone at the party into a karaoke mic through one Bluetooth speaker. Host plays YouTube karaoke, guests join by QR code. Free to try.">
   <meta property="og:url" content="https://echocrowd.app/">
   <meta property="og:image" content="https://echocrowd.app/assets/img/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="EchoCrowd logo and tagline: Every phone is a mic. One speaker. One party.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="EchoCrowd — Every phone is a mic. One speaker. One party.">
-  <meta name="twitter:description" content="Turn every phone in the room into a wireless karaoke mic. Guests join by QR or room code — no app or account needed.">
+  <meta name="twitter:title" content="EchoCrowd - Every Phone Is a Karaoke Mic | Party Karaoke App">
+  <meta name="twitter:description" content="EchoCrowd turns every phone at the party into a karaoke mic through one Bluetooth speaker. Host plays YouTube karaoke, guests join by QR code. Free to try.">
   <meta name="twitter:image" content="https://echocrowd.app/assets/img/og-image.png">
 
   <!-- Fonts + styles -->
@@ -46,7 +46,12 @@
         "@id": "https://echocrowd.app/#org",
         "name": "EchoCrowd",
         "url": "https://echocrowd.app/",
-        "logo": "https://echocrowd.app/assets/img/icon-512.png",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://echocrowd.app/assets/img/icon-512.png",
+          "width": 512,
+          "height": 512
+        },
         "email": "support@echocrowd.app",
         "founder": { "@type": "Person", "name": "Gopal Niraula" }
       },
@@ -61,11 +66,73 @@
         "@type": "SoftwareApplication",
         "name": "EchoCrowd",
         "applicationCategory": "EntertainmentApplication",
-        "operatingSystem": "Android, iOS",
+        "operatingSystem": "Android",
         "description": "Turn phones into wireless microphones that all play through one Bluetooth speaker, with YouTube and local karaoke and synced lyrics.",
         "downloadUrl": "https://download.echocrowd.app/latest.apk",
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "offers": { "@type": "Offer", "price": 0, "priceCurrency": "USD" },
         "publisher": { "@id": "https://echocrowd.app/#org" }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://echocrowd.app/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How much latency should I expect?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Bluetooth speaker is most of it. Standard Bluetooth (SBC or AAC) typically adds around 150–250 ms, while wired aux or USB is much faster (roughly 5–25 ms) and low-latency Bluetooth or LE Audio sits in between. Wired is the fastest option; EchoCrowd’s low-latency mode keeps the Wi-Fi hop small with 10 ms audio packets and a low-latency Wi-Fi lock."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need Wi-Fi or internet?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You need a local network: the host and guests on the same Wi-Fi, or guests connected to the host phone’s hotspot. Voice travels directly between the phones and never leaves your network, so no internet is needed to sing. YouTube and lyric lookups do need an internet connection; local files don’t."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can iPhone guests join without the app?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The host phone serves a small browser page over your local network. iPhone guests open the link or scan the QR in Safari, allow the microphone and start singing — no install, no account. Keep the page open and the screen on while singing, since iOS pauses the mic when Safari is in the background or the phone locks. The iPhone app is coming soon to the App Store."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is my voice recorded or sent to the cloud?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Voice is streamed in real time to the host phone over your local Wi-Fi and played through the speaker. It is not recorded or sent to EchoCrowd’s servers by default, and guests never need an account. If a recording feature is ever enabled by the host, the recording stays on the host’s device unless they share it. Read the full Privacy Policy."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do guests need the app or an account?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Never. Guests join by scanning the QR code or typing the room code — no install, no sign-up and no payment, on Android or iPhone. Only the host uses the EchoCrowd app, and a host account is optional (needed only to sync PRO across phones)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What can I sing?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "YouTube karaoke and local audio files. Search inside EchoCrowd or paste a YouTube link, video ID or playlist — paste-a-link never uses search quota — or load MP3, M4A, WAV, OGG and FLAC files from the host phone. Synced lyrics are matched automatically from LRCLIB whenever they’re available."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I get more than 4 mics?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Free rooms include 4 mics. When a fifth guest tries to join, the host can watch a short rewarded ad for one extra mic slot (up to 12 for the night), or unlock all 12 mics plus extras with Party Pass for $1.99 or PRO."
+            }
+          }
+        ]
       }
     ]
   }
@@ -103,6 +170,7 @@
             <img src="/assets/img/brand-lockup.png" width="169" height="40" alt="EchoCrowd">
           </p>
           <h1 id="hero-title">
+            <span class="sr-only">EchoCrowd — karaoke app: </span>
             <span>Every phone</span>
             <span>is a mic.</span>
             <span class="soft">One speaker.</span>
@@ -654,17 +722,17 @@
             <div>
               <p class="footer-title">Explore</p>
               <ul class="footer-links" role="list">
+                <li><a href="#download">Download APK</a></li>
                 <li><a href="#how-it-works">How it works</a></li>
                 <li><a href="#features">Features</a></li>
                 <li><a href="#pricing">Pricing</a></li>
                 <li><a href="#faq">FAQ</a></li>
-                <li><a href="#download">Android APK</a></li>
               </ul>
             </div>
             <div>
               <p class="footer-title">Legal</p>
               <ul class="footer-links" role="list">
-                <li><a href="/privacy">Privacy</a></li>
+                <li><a href="/privacy">Privacy Policy</a></li>
                 <li><a href="/terms">Terms</a></li>
                 <li><a href="/delete-account">Delete account</a></li>
                 <li><a href="/app-ads.txt">app-ads.txt</a></li>

@@ -170,6 +170,19 @@ figure {
   overflow: visible;
 }
 
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
 /* ---------- Buttons & pills ---------------------------------------------- */
 .btn {
   display: inline-flex;
@@ -2626,6 +2639,7 @@ figure {
   .nav__cta {
     margin-top: 8px;
     justify-content: center;
+    min-height: 44px;
   }
 
   .hero__inner {
@@ -2771,6 +2785,17 @@ figure {
 @media (max-width: 640px) {
   :root {
     --header-h: 68px;
+  }
+
+  .footer-links {
+    gap: 0;
+  }
+
+  .footer-links a,
+  .footer-compact__links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
   }
 
   .hero {

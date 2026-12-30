@@ -103,8 +103,19 @@ Easiest path: use **Cloudflare DNS** for the domain (free).
    (usually minutes, can take a few hours).
 3. In **Workers & Pages → echocrowd → Custom domains → Set up a custom domain**, add:
    - `echocrowd.app` (apex — this is the URL the stores and AdMob check)
-   - `www.echocrowd.app` (optional — then add a Redirect Rule `www` → apex, or rely on
-     Cloudflare's automatic redirect once both are attached)
+   - `www.echocrowd.app` (optional — also attach it, then add a redirect rule below)
+   Cloudflare Pages `_redirects` cannot do domain-level redirects, and attaching both hostnames
+   does **not** redirect `www` automatically (it serves a 200 copy of the site), so add a
+   Cloudflare **Redirect Rule** once:
+   - Dashboard → the `echocrowd.app` zone → **Rules → Redirect Rules → Create rule**.
+   - Rule name: `www to apex`.
+   - When incoming requests match: custom filter expression
+     `http.host eq "www.echocrowd.app"`.
+   - Then: **Dynamic redirect**, expression
+     `concat("https://echocrowd.app", http.request.uri.path)`, status **301**, preserve query
+     string enabled.
+   - All pages have a `<link rel="canonical" href="https://echocrowd.app/...">` tag as a
+     second line of defence, but the rule is what makes `www` redirect properly for SEO.
 4. Cloudflare creates the DNS records automatically when the zone is on Cloudflare.
    For reference, the records look like:
 
@@ -128,6 +139,12 @@ Easiest path: use **Cloudflare DNS** for the domain (free).
    - `https://echocrowd.app/delete-account`
    - `https://echocrowd.app/app-ads.txt`
    - `http://echocrowd.app/` should redirect to `https://`.
+   - `https://www.echocrowd.app/` and `https://www.echocrowd.app/privacy` should return a
+     `301` to the same path on `https://echocrowd.app/...`, once the Redirect Rule above is
+     saved. Check with:
+     ```powershell
+     curl.exe -sS -o NUL -w "%{http_code} %{redirect_url}`n" https://www.echocrowd.app/
+     ```
 
 Store review also expects the pages to return `200` at the exact clean URLs, so keep the
 filenames as they are (`privacy.html` → `/privacy`, etc.).
