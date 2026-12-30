@@ -22,7 +22,7 @@ the free tier.
 | `delete-account.html` | `/delete-account` | Account deletion page required by Google Play / the App Store |
 | `404.html` | any missing URL | Friendly not-found page (used automatically by Cloudflare Pages) |
 | `app-ads.txt` | `/app-ads.txt` | AdMob `app-ads.txt` — **placeholder publisher ID, replace it** |
-| `assets/css/site.css` | — | One shared stylesheet for every page |
+| `assets/css/site.css` | — | One shared stylesheet for every page. HTML links it as `site.css?v=YYYYMMDD`; bump the query string in all HTML files whenever CSS changes so cached copies refresh. |
 | `assets/js/site.js` | — | Mobile nav, scroll reveal, FAQ accordion, copy-checksum button |
 | `assets/fonts/` | — | Self-hosted Inter (400/500/600/700), subset Latin, woff2 |
 | `assets/img/` | — | Brand art derived from `../logo.webp` / `../BrandMark.webp`, app screenshots, OG image, icons |
